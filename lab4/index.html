@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Technology Trends Outlook — Lab 4</title>
+
+  <!-- Link your Lab-4 stylesheet -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Optional wrapper to get the card look defined in styles.css -->
+  <div class="page">
+
+    <article aria-labelledby="main-title">
+      <h1 id="main-title">McKinsey Technology Trends Outlook</h1>
+
+      <p class="lede">
+        The global technology landscape is undergoing significant shifts, propelled by fast-moving
+        innovations in technologies. These are exponentially increasing demand for computing power,
+        capturing the attention of management teams and the public, and accelerating experimentation.
+        These developments are occurring against a backdrop of rising global competition as countries
+        and corporations race to secure leadership in producing and applying these strategic technologies.
+      </p>
+
+      <p>
+        This year’s <em>McKinsey Technology Trends Outlook</em> provides in-depth perspectives on 13—a
+        “baker’s dozen”—frontier technology trends with the potential to transform global business.
+        Executives today face a mandate to navigate rising complexity, scale emerging solutions, and
+        build trust in a world where the lines between digital and physical and centralized and
+        decentralized continue to blur.
+      </p>
+
+      <p>
+        The insights in this report can help business leaders decide which of these frontier technologies
+        are most relevant to their companies by demonstrating how others are starting to apply them today.
+        These findings emerge from our analysis of quantitative measures of interest, innovation, equity
+        investment, and talent that underpin each of the 13 trends and explore the underlying technologies,
+        uncertainties, and questions around them.
+      </p>
+
+      <p>(For more about our research, please see the sidebar, “Research methodology.”)</p>
+    </article>
+
+    <article aria-labelledby="addendum-title">
+      <h2 id="addendum-title">Addendum: Presentational CSS Rationale</h2>
+
+      <p>
+        <strong>Font choices.</strong> A clean sans-serif stack (system UI fonts) supports long-form reading with
+        consistent rendering across platforms, while monospace is reserved for timestamps and inline code for
+        quick recognition. <strong>Sizing.</strong> Body text is set to 18px for desktop readability with a 1.65
+        line-height; headings scale via fluid <code>clamp()</code> values to maintain hierarchy without overwhelming
+        the text. <strong>Color.</strong> A low-glare dark palette improves contrast and reduces eye strain;
+        a restrained blue accent communicates emphasis and interaction affordances. <strong>Spacing.</strong> The
+        reading column is constrained to <code>72ch</code> to prevent line fatigue. Articles use generous padding,
+        soft elevation, and subtle rules to separate sections and improve scanability on laptop-sized screens.
+      </p>
+
+      <p>
+        <strong>Why this helps this page.</strong> The essay is text-heavy; the layout focuses on rhythm and clarity:
+        a lead paragraph draws the reader in, secondary paragraphs use calmer contrast, and semantic elements
+        remain neutral while appearance is handled purely by CSS for maintainability.
+      </p>
+
+      <h2>HTML abuse (fixes and decisions)</h2>
+      <ul>
+        <li>Ensured the essay title is an <code>&lt;h1&gt;</code> (top-level heading) instead of a lower heading used for size.</li>
+        <li>Kept emphasis via semantic <code>&lt;em&gt;</code> instead of bold tags for visual weight—actual styling handled in CSS.</li>
+        <li>Avoided layout tables; any future tabular data should use semantic <code>&lt;table&gt;</code> only for data, styled with CSS.</li>
+        <li>All spacing, colors, and borders are CSS-only; no presentational HTML attributes were used.</li>
+      </ul>
+    </article>
+
+    <footer>
+      <p>Last updated:
+        <span id="lastModified"></span>
+      </p>
+    </footer>
+
+  </div><!-- /.page -->
+
+  <script>
+    // Required footer script from the assignment
+    var x = document.lastModified;
+    document.getElementById('lastModified').textContent = x;
+  </script>
+</body>
+</html>
